@@ -1,0 +1,21 @@
+# C Sharp (C#)
+C# es un lenguaje de programación orientado a objetos desarrollado y estandarizado por Microsoft como parte de su plataforma .NET, permite a los desarrolladores crear una gran variedad de aplicaciones seguras y sólidas que se ejecutan en .NET Framework. Se la puede usar para crear aplicaciones de Windows, servicios web XML, componentes distribuidos, aplicaciones cliente-servidor, aplicaciones de base de datos. Proporciona un editor de código avanzado, un depurador integrado y otras herramientas que facilitan el desarrollo de aplicaciones
+# Base de datos
+Es una serie de datos organizados y relacionados entre sí que estan guardados o almacenados en un mismo contexto, además de que estos datos pueden ser editados a gusto del desarrollador.
+# Concurrencia
+La programación concurrente es la ejecución simultánea de múltiples tareas interactivamente, es decir, que para ejecutar uno de ellos, no hace falta que se haya ejecutado otro.
+# Herencia
+La herencia (a la que habitualmente se denomina subclase) proviene del hecho de que la subclase (la nueva clase creada) contiene los atributos y métodos de la clase primaria, en pocas palabras una Clase crea a otra Clase pero esta sera denominada subclase.
+# Polimorfismo
+Es la capacidad que tienen los objetos de una clase de responder al mismo mensaje o evento en función de los parámetros utilizados durante su invocación
+# DataGridView
+El control DataGridView proporciona una forma eficaz y flexible de mostrar datos en formato de tabla, regularmente mostrandolos en formularios de Windows. Altamente configurable y extensible, y proporciona muchas propiedades, métodos y eventos para personalizar su apariencia y comportamiento.
+# Programación Orientada a Objetos
+Es un paradigma de programación que usa objetos y sus interacciones, para diseñar aplicaciones y programas informáticos. Está basado en varias técnicas, incluyendo herencia, abstracción, polimorfismo y encapsulamiento. 
+# DLL
+Lenguaje de Definición de Datos (data definition language) 
+# SGBD
+Los Sistemas Gestores de Bases de Datos (SGBD), también conocidos como sistemas manejadores de bases de datos o DBMS (DataBase Management System), son un conjunto de programas que manejan todo acceso a la base de datos, con el objetivo de servir de interfaz entre ésta, el usuario y las aplicaciones utilizadas.
+# Instancia de Base de Datos
+Es el conjunto de datos almacenados en la BD en un cierto momento controla todas las solicitudes de aplicación para trabajar con datos de cualquiera de las bases de datos administradas por dicha instancia.
+
